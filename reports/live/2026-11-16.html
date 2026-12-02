@@ -81,7 +81,6 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <p><strong>房东 -- 收租 (轮子)</strong></p>
 <ul>
 <li>卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (跌日): 单边主跌浪 (20 日跌 -15.3%): 不卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (可能买 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>, 见猎场)</li>
-<li>卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> (涨日): 无持股, 不卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span></li>
 </ul>
 <p><strong>房东 -- 抄底加仓 (浪 2)</strong>: [不抄] 不抄 (VIX 倒挂且底部读数 1/8 &lt; 4): 到价也不买</p>
 <ul>
@@ -89,7 +88,7 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <li>2. 跌到第 2 档 577.52: 买 <strong>2027-09-17 C540</strong> (305 天) 代替第 2 份股票; 今天中间价 155.65 = $15,565/张 (到价时更便宜); 到那价位时 每张 delta +67 股, <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> +0.15 股/$1, theta -16.74$/天, vega +190.24$/波动率点; 1 张约等于 67 股, 每天时间损耗约 $16.74/张 (长期 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 的 theta 小, 这是选 9-18 个月的原因); <span class="term" tabindex="0" data-tip="隐含波动率: 期权价格里市场预期的波动幅度, 越高期权越贵。">IV</span> 偏贵时改用下面的价差</li>
 <li>4. 跌进深回撤区 590.08-630.16 (回吐 61.8%-78.6%): 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 价差 (30-60 天, 卖约 630 的 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> / 买低一到两档), 最大亏损封顶, <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> / vega 风险被买入腿抵掉; 当天按表重选合约</li>
 <li>5. 不做: 浪 2 里卖近月 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 封顶 (会被反弹打穿); 买近月虚值 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 当彩票 (theta 吃光)</li>
-<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算; 已持股的票按持仓操作 (轮子: <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 1 份 = 持股 1/6, 往下速度尺 q90, 两周到期, 股票 + <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 敞口 &lt;= 1.5 倍持股), 不按这里</li>
+<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算</li>
 </ul>
 <p><strong>猎场</strong>: 没有信号; 放量收上 705.44 (20 日高) = 看猎场做多</p>
 <p><strong>鲸群期权布局 (供你判断)</strong></p>
@@ -108,12 +107,8 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <p><strong>房东 -- 收租 (轮子)</strong></p>
 <ul>
 <li>卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (跌日): 单边主跌浪 (收在 <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> 翻转位 314.2 下方 (TRENDING)): 不卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (可能买 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>, 见猎场)</li>
-<li>卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> (涨日): <strong>11-20 C345</strong> (+16.3%, $48); 0.56 中间价 = $56 / 张, 可卖 51 张; 速度第 93 <span class="term" tabindex="0" data-tip="当前估值在该股自身历史里的位置: 第 10 百分位 = 历史上 90% 的时间比现在贵。">百分位</span> (465 个窗口): +15% 档 4 日, 摸到概率 10%; 被套 roll 门槛: 涨过行权价后再涨 &gt; 0.1% (即本周期 4 日从现价涨 &gt; 16.4%) roll 就倒贴; 同距离 roll 每周期能吸收 周 0.2% / 月 2.5%; 近 20 日涨速折到本周期 +0.1% -&gt; 平手; 这种卖法收租上限年化约 8%, 股票涨得比它快就该持有不该收租</li>
-<ul>
-<li>速度尺档摸到概率 10%, 到期价内 7%, 年化 10%</li>
 </ul>
-</ul>
-<p><strong>房东 -- 抄底加仓 (浪 2)</strong>: [不抄] 本浪不买: 估值门价 133.74 在浪 1 起点 244.51 下方, 浪坏之前到不了 (持仓相关内容只在本地版)</p>
+<p><strong>房东 -- 抄底加仓 (浪 2)</strong>: [不抄] 本浪不买: 估值门价 133.74 在浪 1 起点 244.51 下方, 浪坏之前到不了</p>
 <p><strong>猎场</strong>: 没有信号; 放量收上 331.86 (20 日高) = 看猎场做多</p>
 <p><strong>鲸群期权布局 (供你判断)</strong></p>
 <ul>
@@ -129,7 +124,6 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <p><strong>房东 -- 收租 (轮子)</strong></p>
 <ul>
 <li>卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (跌日): 单边主跌浪 (收在 <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> 翻转位 691.8 下方 (TRENDING)): 不卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (可能买 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>, 见猎场)</li>
-<li>卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> (涨日): 无持股, 不卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span></li>
 </ul>
 <p><strong>房东 -- 抄底加仓 (浪 2)</strong>: --</p>
 <p><strong>猎场</strong>: 没有信号</p>
@@ -149,7 +143,6 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <p><strong>房东 -- 收租 (轮子)</strong></p>
 <ul>
 <li>卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (跌日): 不卖: VIX 倒挂 (股灾 / 暴跌), 底部读数 &gt;= 4 才卖梯子</li>
-<li>卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> (涨日): 无持股, 不卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span></li>
 </ul>
 <p><strong>房东 -- 抄底加仓 (浪 2)</strong>: [不抄] 不抄 (VIX 倒挂且底部读数 1/8 &lt; 4): 到价也不买</p>
 <ul>
@@ -178,7 +171,6 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <p><strong>房东 -- 收租 (轮子)</strong></p>
 <ul>
 <li>卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (跌日): 不卖: VIX 倒挂 (股灾 / 暴跌), 底部读数 &gt;= 4 才卖梯子</li>
-<li>卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> (涨日): 无持股, 不卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span></li>
 </ul>
 <p><strong>房东 -- 抄底加仓 (浪 2)</strong>: --</p>
 <p><strong>猎场</strong>: 没有信号</p>
@@ -198,7 +190,6 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <p><strong>房东 -- 收租 (轮子)</strong></p>
 <ul>
 <li>卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (跌日): 单边主跌浪 (收在 <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> 翻转位 401.7 下方 (TRENDING)): 不卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> (可能买 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>, 见猎场)</li>
-<li>卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> (涨日): 无持股, 不卖 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span></li>
 </ul>
 <p><strong>房东 -- 抄底加仓 (浪 2)</strong>: [不抄] 不抄 (VIX 倒挂且底部读数 1/8 &lt; 4): 到价也不买</p>
 <ul>
@@ -335,7 +326,7 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <li>1. 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>: 不卖 (做多分类 未评分; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> = 承诺接货, 只给买房 / 拿着); 到第 1 档直接买股</li>
 <li>2. 跌到第 2 档 1,074.61: 买 <strong>2028-01-21 C1020</strong> (431 天) 代替第 2 份股票; 今天中间价 266.50 = $26,650/张 (到价时更便宜); 到那价位时 每张 delta +68 股, <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> +0.10 股/$1, theta -20.44$/天, vega +417.50$/波动率点; 1 张约等于 68 股, 每天时间损耗约 $20.44/张 (长期 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 的 theta 小, 这是选 9-18 个月的原因); <span class="term" tabindex="0" data-tip="隐含波动率: 期权价格里市场预期的波动幅度, 越高期权越贵。">IV</span> 偏贵时改用下面的价差</li>
 <li>5. 不做: 浪 2 里卖近月 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 封顶 (会被反弹打穿); 买近月虚值 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 当彩票 (theta 吃光)</li>
-<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算; 已持股的票按持仓操作 (轮子: <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 1 份 = 持股 1/6, 往下速度尺 q90, 两周到期, 股票 + <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 敞口 &lt;= 1.5 倍持股), 不按这里</li>
+<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算</li>
 </ul>
 <p><strong>猎场</strong>: 没有信号</p>
 <p><strong>鲸群期权布局 (供你判断)</strong></p>
@@ -417,7 +408,7 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <li>1. 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>: 不卖 (做多分类 未评分; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> = 承诺接货, 只给买房 / 拿着); 到第 1 档直接买股</li>
 <li>2. 跌到第 2 档 551.37: 买 <strong>2028-01-21 C520</strong> (431 天) 代替第 2 份股票; 今天中间价 389.00 = $38,900/张 (到价时更便宜); 到那价位时 每张 delta +68 股, <span class="term" tabindex="0" data-tip="期权做市商的对冲强度; 负 gamma 时做市商追涨杀跌, 波动放大。">gamma</span> +0.15 股/$1, theta -12.87$/天, vega +214.98$/波动率点; 1 张约等于 68 股, 每天时间损耗约 $12.87/张 (长期 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 的 theta 小, 这是选 9-18 个月的原因); <span class="term" tabindex="0" data-tip="隐含波动率: 期权价格里市场预期的波动幅度, 越高期权越贵。">IV</span> 偏贵时改用下面的价差</li>
 <li>5. 不做: 浪 2 里卖近月 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 封顶 (会被反弹打穿); 买近月虚值 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 当彩票 (theta 吃光)</li>
-<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算; 已持股的票按持仓操作 (轮子: <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 1 份 = 持股 1/6, 往下速度尺 q90, 两周到期, 股票 + <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 敞口 &lt;= 1.5 倍持股), 不按这里</li>
+<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算</li>
 </ul>
 <p><strong>猎场</strong>: 没有信号</p>
 <p><strong>鲸群期权布局 (供你判断)</strong></p>
@@ -480,7 +471,7 @@ line-height:1.5;padding:6px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0
 <li>1. 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span>: 不卖 (做多分类 未评分; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> = 承诺接货, 只给买房 / 拿着); 到第 1 档直接买股</li>
 <li>2. 跌到第 2 档 365.64: 买 9-18 个月 delta 0.60-0.75 的 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 代替第 2 份股票 (今天链上没有合格报价, 到时再选)</li>
 <li>5. 不做: 浪 2 里卖近月 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 封顶 (会被反弹打穿); 买近月虚值 <span class="term" tabindex="0" data-tip="看涨期权。持股者卖 call = 收租, 股价涨过行权价就要交货。">call</span> 当彩票 (theta 吃光)</li>
-<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算; 已持股的票按持仓操作 (轮子: <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 1 份 = 持股 1/6, 往下速度尺 q90, 两周到期, 股票 + <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 敞口 &lt;= 1.5 倍持股), 不按这里</li>
+<li>6. 仓位与对冲: 同一驱动同一方向的权利金合计 &lt;= 组合 2%; 卖 <span class="term" tabindex="0" data-tip="看跌期权。卖 put = 承诺在行权价接货, 先收一笔权利金。">put</span> 的名义金额按股票仓位算</li>
 </ul>
 <p><strong>猎场</strong>: 没有信号</p>
 <p><strong>鲸群期权布局 (供你判断)</strong></p>
